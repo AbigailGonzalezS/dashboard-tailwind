@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+  <main class="max-w-7xl mx-auto p-8">
+
+    <!-- ENCABEZADO -->
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold">
+        Dashboard
+      </h1>
+
+      <p class="text-gray-600 mt-1">
+        Bienvenido de nuevo, admin.
+      </p>
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- TARJETAS KPI -->
+    <!-- ========================= -->
+
+    <section class="grid grid-cols-4 gap-6 mb-8">
+
+      <!-- Usuarios Totales -->
+      <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+
+        <div class="flex justify-between items-center">
+
+          <p class="text-sm font-medium text-gray-500">
+            Usuarios Totales
+          </p>
+
+          <span
+            class="bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full">
+            +12%
+          </span>
+
+        </div>
+
+        <h2 class="text-3xl font-bold mt-3">
+          8,249
+        </h2>
+
+        <p class="text-sm text-gray-600 mt-1">
+          Aumentó 1,093 esta semana
+        </p>
+
+      </div>
+
+
+      <!-- Ingresos -->
+      <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+
+        <div class="flex justify-between items-center">
+
+          <p class="text-sm font-medium text-gray-500">
+            Ingresos
+          </p>
+
+          <span
+            class="bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full">
+            +8%
+          </span>
+
+        </div>
+
+        <h2 class="text-3xl font-bold mt-3">
+          $24,780
+        </h2>
+
+        <p class="text-sm text-gray-600 mt-1">
+          $2,567 más que el mes pasado
+        </p>
+
+  
